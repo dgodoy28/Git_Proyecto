@@ -1,0 +1,22 @@
+ {
+    "crear":{
+    "departamento":"Departamento De La Paz",
+    "municipio":"Cabañas",
+    "aldea":"El Palmar",
+    "areageografica":"Rural",
+    "latitud":" ",
+    "longitud":" ",
+    "nombrecentro":"PRUEBAS QA",
+    "codigocentro":"12345",
+    "nivelcentro":"Basica Comun",
+    "plantel":"1234566",
+    "numerocentros":"3",
+    "numeroaulas":"6",
+    "numeropisos":"2",
+    "tipoestructura":"Concreto",
+    "tipolosa":"Losa concreto",
+    "tipocimentacion":"Otros",
+    "superficie":"36000",
+    "valorpormetro": "1500236.365"
+  }
+}

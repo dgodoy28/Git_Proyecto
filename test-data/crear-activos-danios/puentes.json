@@ -1,0 +1,18 @@
+{
+  "crear":{
+    "departamento":"Departamento De Choluteca",
+    "municipio":"Apacilagua",
+    "nombredelpuente":"",
+    "nombredeltramo":"",
+    "idpuente":"",
+    "latitud":"",
+    "longitud":"",
+    "tipodematerial":"Acero",
+    "tipoconstruccion":"Concreto",
+    "area":"",
+    "numerocarrriles":"",
+    "numerodeapoyos":"",
+    "largo":"",
+    "valormetroslineales":""
+  }
+}

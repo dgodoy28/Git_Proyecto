@@ -1,0 +1,13 @@
+{
+  "crear":{
+    "departamento":"Departamento De Atlantida",
+    "municipio":"Arizona",
+    "fechaocurrencia":"2020-03-28",
+    "nombreevento":"PRUEBAS QA",
+    "tipofenomeno":"Lluvia",
+    "conceptogasto":"PRUEBAS QA GASTO",
+    "fuenterecurso":"Federal",
+    "montolempiras":"1500236.96",
+    "Especificar":"Prueba otro fuente de recurso"
+  }
+}

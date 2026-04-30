@@ -1,0 +1,25 @@
+{
+  "crear":{
+    "tipofenomeno":"Tormenta",
+    "detalleevento":"Prueba",
+    "departamento":"Departamento De Atlantida",
+    "municipio":"Arizona",
+    "aldea":"Agua Caliente",
+    "tarjetadedatos":"123",
+    "fallecidos":"2",
+    "heridos":"1",
+    "perdidos":"5",
+    "casasdestruidas*":"1",
+    "casasdaniadas*":"1",
+    "afectadosindirectos":"5",
+    "afectadosdirectos":"2",
+    "reubicados":"5",
+    "evacuados":"2",
+    "perdidaseco*":"5236563.68",
+    "centroeducativo":"2",
+    "hospitales*":"0",
+    "danioscultivos":"10",
+    "ganadoperdido":"0",
+    "danioscarreteras*":"0"
+  }
+}

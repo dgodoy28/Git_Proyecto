@@ -1,0 +1,37 @@
+{
+    "buscardemanda": {
+      "nroexpediente": "0301-2000-706348-LAB"
+    },
+  
+    "paso1": {
+      "instanciaactual": "Recurso Extraordinario De Casación" ,
+      "estadodelproceso": "Sentencia en firme"           
+    },
+  
+    "paso2": {
+      "tipoderecursoseinterpuso": "Casación",
+      "fechapronunciamientootrorecurso":"2025-03-03",
+      "sentidopronunciamientoOR" : "no",
+      "sentidopronunciamientoDF" : "yes",
+      "fechapronunciamientodefensaprevia":"2025-03-03",
+      "juzgadodeletras": "Juzgado de letras de puerto lempira",
+      "fechapronunciamientoprimera":"2025-03-03",
+      "cortedeapelelacion":"Corte primera de apelaciones de la ceiba",
+      "fechapronunciamientosegunda":"2025-03-03",
+      "salas":"Sala de lo civil",
+      "fechapronunciamientorecurso":"2025-03-03",
+      "tiempoestimadomeses": "25"  
+    },
+  
+    "paso4": {
+      "falloprimera": "no",
+      "fallosegunda": "no",
+      "fallorecurso": "si",
+      "fortalezaDefensa": 2,
+      "fortalezaProbatoria": 3,
+      "riesgoProcesal": 4,
+      "nivelJurisprudencia": 5,
+       "_comentario": "criterios cualitativos se permiten valores entre 2 y 5"
+      }
+  
+  }

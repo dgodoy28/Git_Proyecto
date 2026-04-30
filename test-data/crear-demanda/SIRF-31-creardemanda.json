@@ -1,0 +1,65 @@
+{
+    "paso1": {
+      "departamento": "Departamento De Comayagua",
+      "municipio": "Comayagua",
+      "anio": "2000",
+      "expediente": "12",
+      "jurisdiccion": "Laboral",
+      "fechapresentaciondemanda": "2000-02-23",
+      "instituciondemandada": "Empresa Nacional de Energía Eléctrica",
+      "organismodederechoprivado": "No",
+      "defensaprevia":1,
+      "instanciaactual": "Recurso Extraordinario De Casación",
+      "estadodelproceso": "Sentencia en firme",
+      "pretension": "Nivelacion Salarial" 
+    },
+  
+    "paso2": {
+      "tipocuantia": "Determinada",
+      "monedadelacuantia": "Dolar estadounidense",
+      "valordelacuantia":"25000000",
+      "Componenteindeterminado": "pruebas QA",
+      "tipoderecursoseinterpuso": "Casación",
+      "sentidopronunciamientoOR" : "no",
+      "fechapronunciamientootrorecurso":"2025-03-03",
+      "sentidopronunciamientoDF" : "yes",
+      "fechapronunciamientodefensaprevia":"2025-03-04",
+      "juzgadodeletras": "Juzgado de letras seccional de la ceiba",
+      "fechapronunciamientoprimera":"2025-03-05",
+      "cortedeapelelacion":"Corte primera de apelaciones de la ceiba",
+      "fechapronunciamientosegunda":"2025-03-03",
+      "salas":"Sala de lo civil",
+      "fechapronunciamientorecurso":"2025-03-03",
+      "tiempoestimadomeses": "25"  
+      }, 
+  
+    "paso3": {
+      "colegiacionprocuradorauxiliar": "1223",
+      "nombreprocuradorauxiliar": "maria juana flores nuñez",
+      "colegiacionprocuradorjudicial": "23654",
+      "nombreprocuradorjudiacial": "joel angel castillo martinez",
+      "instituciondefensa": "Empresa Nacional de Energía Eléctrica",
+      "observaciones": "Ninguno",
+      "recomendaciones": "Ninguno"
+    },
+  
+    "paso4": {
+        "tipodepersona": "Natural",
+        "nombres": "mario juan",
+        "apellidos": "flores lopez",
+        "tipoidentificacion": "DNI",
+        "nroidentificacion": "1501199536989",
+        "ultimosalariomensual": "18000",
+        "pretesionsalarialmensual": "18001",
+        "fechaingresoempleado": "1995-12-31",
+        "soliciaintereses": true,
+        "falloprimera": "no",
+        "fallosegunda": "no",
+        "fallorecurso": "no",
+        "fortalezaDefensa": 1,
+        "fortalezaProbatoria": 2,
+        "riesgoProcesal": 3,
+        "nivelJurisprudencia": 3
+        }
+  
+  }

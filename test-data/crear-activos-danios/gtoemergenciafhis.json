@@ -1,0 +1,17 @@
+{
+  "crear":{
+    "departamento":"Departamento De Atlantida",
+    "municipio":"Arizona",
+    "fechaocurrencia":"2020-03-28",
+    "nombreevento":"PRUEBAS QA",
+    "tipofenomeno":"Lluvia",
+    "sector":"Salud",
+    "conceptogasto":"PRUEBAS QA GASTO",
+    "fuenterecurso":"Federal",
+    "ctoprevencion":"1500236.96",
+    "ctoinversion":"2500236.96",
+    "ctosupervision":"15000236.98",
+    "ctototal":"",
+    "Especificar":"Prueba otro fuente de recurso"
+  }
+}

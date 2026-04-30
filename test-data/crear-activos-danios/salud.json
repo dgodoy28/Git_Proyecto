@@ -1,0 +1,15 @@
+{
+  "crear":{
+    "idcentro":"",
+    "departamento":"Departamento De Atlantida",
+    "municipio":"Arizona",
+    "tipocentrosalud":"HOSPITAL BASICO",
+    "nombrecentro":"",
+    "latitud":"",
+    "longitud":"",
+    "numerodepisos":"",
+    "caracteristicasconstructivas":"Muros de carga de mamposteria / Lamina dos aguas de acero / Cimentacion",
+    "valorpormetro":"",
+    "areatotal":""
+  }
+}

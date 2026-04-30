@@ -1,0 +1,7 @@
+{
+    "buscardemanda": {
+      "nroexpediente": "0301-2000-711806-LAB",
+      "estadodemanda": "Rechazar",
+      "motivorechazo": "Pruebas QA"
+    } 
+  }

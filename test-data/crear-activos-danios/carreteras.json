@@ -1,0 +1,16 @@
+ {
+    "crear":{
+    "departamento":"Departamento De Choluteca",
+    "municipio":"Apacilagua",
+    "nombrecarretera":"PRUEBAS QA NC",
+    "idtramo":"1234",
+    "nombreteramo":"PRUEBAS QA TR",
+    "descripcion":"PRUEBAS QA CREAR ACTIVO",
+    "pavimentado":"No",
+    "numerocarriles":"4",
+    "largo":"99.0003",
+    "ancho":"99.0002",
+    "tipodematerial":"Tierra",
+    "valorpormetros":"25650988.98"
+  }
+}
