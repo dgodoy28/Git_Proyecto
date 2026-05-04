@@ -20,3 +20,4 @@ Comando instalación - npm install dotenv --save
 
 - @faker-js/faker es una biblioteca de JavaScript que genera datos falsos
 Comando instalación - npm install --save-dev @faker-js/fake
+
